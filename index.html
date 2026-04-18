@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chungath Tourist Home | Premium Stay Chalakudy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --gold: #C9A84C;
+            --dark: #0f0f0f;
+            --light: #ffffff;
+        }
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; overflow-x: hidden; background-color: var(--light); width: 100%; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        
+        .gold-text { color: var(--gold); }
+        .gold-bg { background-color: var(--gold); }
+        
+        /* Premium Bed Image in Hero - Mobile Optimized */
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.6)), 
+            url('https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover; background-position: center; min-height: 100vh;
+            display: flex; align-items: center; width: 100%;
+        }
+
+        .sticky-nav { backdrop-filter: blur(15px); background: rgba(0,0,0,0.95); border-b: 1px solid rgba(255,255,255,0.1); width: 100%; }
+        
+        /* Section Padding for different screens */
+        .section-padding { padding: 4rem 1.5rem; }
+        @media (min-width: 768px) { .section-padding { padding: 6rem 8%; } }
+
+        .card-shadow { transition: 0.4s ease; border: 1px solid #f0f0f0; background: white; }
+        .card-shadow:hover { border-color: var(--gold); transform: translateY(-0.5rem); box-shadow: 0 20px 40px rgba(0,0,0,0.05); }
+        
+        .theme-dark { background-color: var(--dark); color: white; }
+        .theme-light { background-color: var(--light); color: var(--dark); }
+
+        /* Responsive Map Wrapper */
+        .map-wrapper { filter: grayscale(100%); transition: 0.5s; border: 8px solid white; width: 100%; min-height: 300px; height: 100%; }
+        .map-wrapper:hover { filter: none; }
+        @media (min-width: 768px) { .map-wrapper { height: 450px; } }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed top-0 w-full z-[100] sticky-nav">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+            <div class="text-lg md:text-2xl font-bold tracking-[0.2em] md:tracking-[0.3em] gold-text uppercase">CHUNGATH</div>
+            <div class="hidden lg:flex space-x-10 text-[0.65rem] uppercase tracking-[0.2em] font-semibold text-gray-300">
+                <a href="#about" class="hover:text-white transition">About Us</a>
+                <a href="#rooms" class="hover:text-white transition">Rooms</a>
+                <a href="#why-us" class="hover:text-white transition">Why Us</a>
+                <a href="#location" class="hover:text-white transition">Location</a>
+            </div>
+            <a href="tel:+919447631383" class="gold-bg text-black px-4 md:px-6 py-2 md:py-2.5 text-[0.6rem] md:text-[0.65rem] font-bold uppercase tracking-widest flex items-center gap-2 hover:bg-white transition shadow-lg">
+                <i class="fas fa-phone-alt"></i> <span class="hidden sm:inline">Call Now</span><span class="sm:hidden">Call</span>
+            </a>
+        </div>
+    </nav>
+
+    <header class="relative hero-bg text-white px-6 md:px-[8%] pt-20 md:pt-10">
+        <div class="max-w-4xl">
+            <p class="gold-text uppercase tracking-[0.3em] md:tracking-[0.5em] text-[0.55rem] md:text-[0.6rem] font-bold mb-6">Established Excellence</p>
+            <h1 class="text-4xl md:text-8xl mb-8 leading-[1.2] md:leading-[1.1]">Your Perfect Halt <br>in <span class="gold-text italic">Chalakudy</span></h1>
+            <p class="text-xs md:text-base text-gray-300 mb-10 font-light max-w-lg leading-relaxed uppercase tracking-[0.15em] md:tracking-[0.2em]">
+                Clean. Comfortable. Unbeatable Value. <br>Steps from the KSRTC & Private Bus Stand.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 md:gap-5">
+                <a href="#request" class="gold-bg text-center text-black px-10 md:px-12 py-4 md:py-5 font-bold uppercase tracking-widest text-[0.65rem] md:text-[0.7rem] hover:bg-white transition shadow-2xl">Check Availability</a>
+                <a href="#rooms" class="border border-white/30 text-center px-10 md:px-12 py-4 md:py-5 font-bold uppercase tracking-widest text-[0.65rem] md:text-[0.7rem] hover:bg-white hover:text-black transition">View Rooms</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="theme-dark border-y border-white/5 py-10 md:py-12 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+            <div class="text-center">
+                <i class="fas fa-star gold-text mb-3 text-lg md:text-xl"></i>
+                <p class="text-[0.55rem] md:text-[0.6rem] uppercase tracking-widest font-bold text-gray-400">3.7★ Google (471 Reviews)</p>
+            </div>
+            <div class="text-center">
+                <i class="fas fa-map-marker-alt gold-text mb-3 text-lg md:text-xl"></i>
+                <p class="text-[0.55rem] md:text-[0.6rem] uppercase tracking-widest font-bold text-gray-400">Walking Distance to Stand</p>
+            </div>
+            <div class="text-center">
+                <i class="fas fa-wallet gold-text mb-3 text-lg md:text-xl"></i>
+                <p class="text-[0.55rem] md:text-[0.6rem] uppercase tracking-widest font-bold text-gray-400">Rooms from ₹1,260/Night</p>
+            </div>
+            <div class="text-center">
+                <i class="fas fa-hotel gold-text mb-3 text-lg md:text-xl"></i>
+                <p class="text-[0.55rem] md:text-[0.6rem] uppercase tracking-widest font-bold text-gray-400">Non-AC & AC Rooms</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding theme-light">
+        <div class="max-w-7xl mx-auto flex flex-col md:grid md:grid-cols-2 gap-12 md:gap-20 items-center">
+            <div class="order-2 md:order-1">
+                <p class="gold-text font-bold text-[0.6rem] md:text-[0.65rem] uppercase tracking-[0.4em] mb-4 md:mb-6">The Boutique Experience</p>
+                <h2 class="text-3xl md:text-5xl font-bold mb-6 md:mb-8 leading-tight">Kerala Elegance meets <br>Modern Comfort.</h2>
+                <p class="text-gray-600 leading-relaxed mb-6 text-sm md:text-base">
+                    Chungath Tourist Home offers a luxury-feel experience at budget-friendly rates. Strategically located in the heart of Chalakudy, we provide a clean and peaceful sanctuary for travelers, families, and business guests alike.
+                </p>
+                <p class="text-gray-600 leading-relaxed mb-8 text-sm md:text-base font-semibold italic">
+                    "Our commitment to 'Zero Compromise on Cleanliness' has made us the preferred choice for those visiting Athirappilly waterfalls or transit passengers."
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6 border-t border-gray-100">
+                    <div>
+                        <h4 class="font-bold uppercase text-[0.65rem] mb-2">Prime Location</h4>
+                        <p class="text-xs text-gray-500">Steps away from KSRTC & Private terminals.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold uppercase text-[0.65rem] mb-2">24/7 Access</h4>
+                        <p class="text-xs text-gray-500">Always available for your halt and go needs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 grid grid-cols-2 gap-3 md:gap-4 relative w-full">
+                <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?q=80&w=800" class="rounded-sm shadow-2xl mt-8 md:mt-12" alt="Hotel Interior">
+                <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?q=80&w=800" class="rounded-sm shadow-2xl" alt="Lobby">
+                <div class="absolute -z-10 bg-[#C9A84C]/10 w-full h-full -top-4 -left-4 md:-top-6 md:-left-6"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rooms" class="section-padding theme-dark">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-2xl md:text-6xl font-bold mb-4 md:mb-6">Simple Rooms. <br><span class="gold-text italic">Zero Compromise on Cleanliness.</span></h2>
+            <div class="w-16 md:w-20 h-1 gold-bg mx-auto mb-12 md:mb-20"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="card-shadow p-6 md:p-8 text-black">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=600" class="w-full h-48 md:h-56 object-cover mb-6 md:mb-8 grayscale hover:grayscale-0 transition duration-500">
+                    <h3 class="text-lg md:text-xl font-bold mb-3 md:mb-4 uppercase tracking-widest">Standard Non-AC</h3>
+                    <p class="text-[0.65rem] md:text-[0.7rem] text-gray-500 mb-8 md:mb-10 leading-relaxed uppercase tracking-widest">Double bed • fan • TV • wardrobe • kettle • mosquito-netted windows</p>
+                    <div class="flex justify-between items-center border-t pt-6">
+                        <span class="font-bold text-lg">₹1,260</span>
+                        <a href="tel:+919447631383" class="gold-text font-bold text-[0.6rem] uppercase tracking-widest border-b border-[#C9A84C]">Reserve</a>
+                    </div>
+                </div>
+                <div class="card-shadow p-6 md:p-8 text-black border-t-8 border-[#C9A84C] relative md:scale-105 z-10 shadow-2xl">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 gold-bg text-black text-[0.5rem] md:text-[0.55rem] px-5 md:px-6 py-2 font-bold tracking-[0.2em] md:tracking-[0.3em]">EXECUTIVE</div>
+                    <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600" class="w-full h-48 md:h-56 object-cover mb-6 md:mb-8">
+                    <h3 class="text-lg md:text-xl font-bold mb-3 md:mb-4 uppercase tracking-widest gold-text">AC Room</h3>
+                    <p class="text-[0.65rem] md:text-[0.7rem] text-gray-600 mb-8 md:mb-10 leading-relaxed uppercase tracking-widest">All standard amenities + air conditioning for total comfort</p>
+                    <div class="flex justify-between items-center border-t pt-6">
+                        <span class="font-bold text-lg">₹1,800+</span>
+                        <a href="tel:+919447631383" class="gold-bg text-black px-4 md:px-6 py-2.5 font-bold text-[0.6rem] uppercase tracking-widest">Book Now</a>
+                    </div>
+                </div>
+                <div class="card-shadow p-6 md:p-8 text-black">
+                    <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?q=80&w=600" class="w-full h-48 md:h-56 object-cover mb-6 md:mb-8 grayscale hover:grayscale-0 transition duration-500">
+                    <h3 class="text-lg md:text-xl font-bold mb-3 md:mb-4 uppercase tracking-widest">Family Room</h3>
+                    <p class="text-[0.65rem] md:text-[0.7rem] text-gray-500 mb-8 md:mb-10 leading-relaxed uppercase tracking-widest">Spacious layout • ideal for families and groups • multiple bedding options</p>
+                    <div class="flex justify-between items-center border-t pt-6">
+                        <span class="text-gray-400 text-[0.55rem] md:text-[0.6rem] uppercase tracking-widest">Group Rates</span>
+                        <a href="tel:+919447631383" class="gold-text font-bold text-[0.6rem] uppercase tracking-widest border-b border-[#C9A84C]">Inquire</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="section-padding theme-light">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-center text-2xl md:text-3xl font-bold uppercase tracking-[0.2em] md:tracking-[0.3em] mb-16 md:mb-24">The Chungath Choice</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 md:gap-x-16 md:gap-y-20">
+                <div class="flex flex-col items-center md:items-start text-center md:text-left">
+                    <i class="fas fa-broom text-2xl md:text-3xl gold-text mb-4 md:mb-6"></i>
+                    <h4 class="font-bold text-[0.65rem] uppercase mb-4 tracking-widest">Spotlessly Clean</h4>
+                    <p class="text-[0.75rem] md:text-[0.8rem] text-gray-500 italic">"Neat and tidy rooms, every single stay" — Mathew Antony</p>
+                </div>
+                <div class="flex flex-col items-center md:items-start text-center md:text-left">
+                    <i class="fas fa-hand-holding-heart text-2xl md:text-3xl gold-text mb-4 md:mb-6"></i>
+                    <h4 class="font-bold text-[0.65rem] uppercase mb-4 tracking-widest">Helpful Staff</h4>
+                    <p class="text-[0.75rem] md:text-[0.8rem] text-gray-500">Dedicated service confirmed by guests.</p>
+                </div>
+                <div class="flex flex-col items-center md:items-start text-center md:text-left">
+                    <i class="fas fa-map-marked-alt text-2xl md:text-3xl gold-text mb-4 md:mb-6"></i>
+                    <h4 class="font-bold text-[0.65rem] uppercase mb-4 tracking-widest">Unbeatable Location</h4>
+                    <p class="text-[0.75rem] md:text-[0.8rem] text-gray-500">Visible from both bus terminals.</p>
+                </div>
+                <div class="flex flex-col items-center md:items-start text-center md:text-left">
+                    <i class="fas fa-money-bill-wave text-2xl md:text-3xl gold-text mb-4 md:mb-6"></i>
+                    <h4 class="font-bold text-[0.65rem] uppercase mb-4 tracking-widest">Honest Pricing</h4>
+                    <p class="text-[0.75rem] md:text-[0.8rem] text-gray-500">No hidden charges. What you see is what you pay.</p>
+                </div>
+                <div class="flex flex-col items-center md:items-start text-center md:text-left">
+                    <i class="fas fa-utensils text-2xl md:text-3xl gold-text mb-4 md:mb-6"></i>
+                    <h4 class="font-bold text-[0.65rem] uppercase mb-4 tracking-widest">Food & Markets</h4>
+                    <p class="text-[0.75rem] md:text-[0.8rem] text-gray-500">Best local spots within walking distance.</p>
+                </div>
+                <div class="flex flex-col items-center md:items-start text-center md:text-left">
+                    <i class="fas fa-parking text-2xl md:text-3xl gold-text mb-4 md:mb-6"></i>
+                    <h4 class="font-bold text-[0.65rem] uppercase mb-4 tracking-widest">Free Parking</h4>
+                    <p class="text-[0.75rem] md:text-[0.8rem] text-gray-500">Secure on-site parking at no cost.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding theme-dark">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-2xl md:text-3xl text-center italic mb-12 md:mb-16">Guest Reviews</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                <div class="p-6 md:p-8 border border-white/10 bg-white/5">
+                    <div class="gold-text mb-4 md:mb-6 text-[0.55rem]"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-[0.8rem] md:text-[0.85rem] text-gray-300 italic mb-6 md:mb-8">"Comfortable rooms, affordable rate & good customer service."</p>
+                    <p class="text-[0.6rem] font-bold uppercase tracking-widest gold-text">— Adarsh E.K</p>
+                </div>
+                <div class="p-6 md:p-8 border-t-2 border-[#C9A84C] bg-white/10 shadow-2xl">
+                    <div class="gold-text mb-4 md:mb-6 text-[0.55rem]"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <p class="text-[0.8rem] md:text-[0.85rem] text-white italic mb-6 md:mb-8 font-semibold">"Clean, good rooms. Very near to the bus stand — a perfect halt and go."</p>
+                    <p class="text-[0.6rem] font-bold uppercase tracking-widest gold-text">— Gopu Prakash</p>
+                </div>
+                <div class="p-6 md:p-8 border border-white/10 bg-white/5">
+                    <div class="gold-text mb-4 md:mb-6 text-[0.55rem]"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-[0.8rem] md:text-[0.85rem] text-gray-300 italic mb-6 md:mb-8">"Spacious rooms, neat and tidy. Reasonable rates. Cooperative staff."</p>
+                    <p class="text-[0.6rem] font-bold uppercase tracking-widest gold-text">— Uthaman Kunnini</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="section-padding theme-light">
+        <div class="max-w-7xl mx-auto flex flex-col lg:grid lg:grid-cols-2 gap-12 md:gap-20 items-center">
+            <div class="w-full">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6 md:mb-8 italic uppercase tracking-tighter">Find Us Instantly. <br><span class="gold-text">Hard to Miss.</span></h2>
+                <p class="text-gray-600 mb-8 md:mb-10 leading-relaxed text-sm md:text-base">
+                    Located steps from Chalakudy's Private Bus Stand and KSRTC terminal, Chungath Tourist Home is the traveller's most convenient stopover in town.
+                </p>
+                <div class="space-y-4">
+                    <p class="text-[0.65rem] md:text-[0.7rem] font-bold uppercase tracking-widest"><i class="fas fa-map-marker-alt gold-text mr-3 md:mr-4 text-lg"></i> Chalakudy, Thrissur District, Kerala</p>
+                    <p class="text-[0.65rem] md:text-[0.7rem] font-bold uppercase tracking-widest"><a href="tel:+919447631383"><i class="fas fa-phone-alt gold-text mr-3 md:mr-4 text-lg"></i> +91 94476 31383</a></p>
+                </div>
+            </div>
+            <div class="map-wrapper shadow-2xl overflow-hidden">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3925.5252106057665!2d76.33417407408133!3d10.299786267806473!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0802411651fa93%3A0x1f1aafa57d371de2!2sChungath%20Tourist%20Home!5e0!3m2!1sen!2sus!4v1776528309974!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="request" class="section-padding theme-dark">
+        <div class="max-w-2xl mx-auto bg-white p-8 md:p-12 shadow-2xl text-black border-t-8 border-[#C9A84C]">
+            <div class="text-center mb-8 md:mb-10">
+                <h2 class="text-xl md:text-2xl font-bold uppercase tracking-widest mb-3 md:mb-4 italic">Ready for a Clean Stay?</h2>
+                <p class="text-[0.55rem] md:text-[0.6rem] text-gray-400 uppercase tracking-widest">No surprises. No fuss. Just honest hospitality.</p>
+            </div>
+            <form action="https://formspree.io/f/xoqgyyzk" method="POST" class="space-y-6 md:space-y-8">
+                <div>
+                    <label class="text-[0.55rem] md:text-[0.6rem] font-bold uppercase tracking-widest text-gray-400 block mb-2">Your Full Name</label>
+                    <input type="text" name="name" class="w-full border-b border-gray-200 py-2 md:py-3 outline-none focus:border-[#C9A84C] transition font-medium" required>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-10">
+                    <div>
+                        <label class="text-[0.55rem] md:text-[0.6rem] font-bold uppercase tracking-widest text-gray-400 block mb-2">Phone / WhatsApp</label>
+                        <input type="tel" name="phone" class="w-full border-b border-gray-200 py-2 md:py-3 outline-none focus:border-[#C9A84C] transition font-medium" required>
+                    </div>
+                    <div>
+                        <label class="text-[0.55rem] md:text-[0.6rem] font-bold uppercase tracking-widest text-gray-400 block mb-2">Check-in Date</label>
+                        <input type="date" name="date" class="w-full border-b border-gray-200 py-2 md:py-3 outline-none focus:border-[#C9A84C] transition font-medium text-gray-400" required>
+                    </div>
+                </div>
+                <button type="submit" class="w-full gold-bg text-black font-bold py-5 md:py-6 uppercase tracking-[0.4em] md:tracking-[0.6em] text-[0.65rem] md:text-[0.7rem] hover:bg-black hover:text-white transition shadow-xl">Book Your Room Now — Call Us</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-20 theme-light text-center border-t px-4">
+        <h2 class="text-3xl md:text-5xl font-bold mb-8 uppercase tracking-tighter">Instant Booking</h2>
+        <a href="tel:+919447631383" class="gold-bg text-black px-8 md:px-12 py-5 md:py-6 font-bold uppercase tracking-[0.3em] text-xs md:text-sm shadow-2xl flex items-center gap-4 md:gap-6 mx-auto w-fit hover:scale-105 transition transform">
+            <i class="fas fa-phone-alt"></i> Call Us Now: 094476 31383
+        </a>
+    </section>
+
+    <footer class="py-16 md:py-20 theme-dark border-t border-white/5 text-center px-6">
+        <div class="text-2xl md:text-3xl font-bold gold-text tracking-[0.4em] md:tracking-[0.6em] mb-10 md:mb-12 uppercase">CHUNGATH</div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 max-w-5xl mx-auto mb-16 md:mb-20 text-[0.6rem] md:text-[0.65rem] uppercase tracking-[0.3em] md:tracking-[0.4em] text-gray-500 font-semibold">
+            <div>
+                <p class="gold-text mb-3 md:mb-4">Location</p>
+                <p>Near Private Bus Stand, Chalakudy<br>Thrissur District, Kerala</p>
+            </div>
+            <div>
+                <p class="gold-text mb-3 md:mb-4">Direct Contact</p>
+                <a href="tel:+919447631383" class="hover:text-white">+91 94476 31383</a><br>
+                <a href="mailto:chungathtouristhome@gmail.com" class="hover:text-white block mt-2">Email Support</a>
+            </div>
+            <div>
+                <p class="gold-text mb-3 md:mb-4">Reviews</p>
+                <a href="#" class="hover:text-white underline">View on Google Maps</a>
+            </div>
+        </div>
+        <p class="text-[0.5rem] md:text-[0.55rem] text-gray-800 uppercase tracking-[0.8em] md:tracking-[1.2em] pt-10 border-t border-white/5">
+            Value Well Spent.
+        </p>
+    </footer>
+
+</body>
+</html>
